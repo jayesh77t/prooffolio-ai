@@ -1,0 +1,6 @@
+{
+  "name": "Prooffolio AI",
+  "description": "Autonomous Financial Intelligence & Multi-Agent Research Desk",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
